@@ -1,0 +1,73 @@
+﻿@{
+    ViewData["Title"] = "Velkommen til Mealfolio";
+}
+
+@*Bruges til bekræftelse af register*@
+@if (TempData["RegisterSuccess"] != null && (bool)TempData["RegisterSuccess"] == true)
+{
+    <div class="alert alert-success mb-4">
+        Bruger oprettet! Du kan nu logge ind.
+    </div>
+}
+
+<div class="d-flex justify-content-center gap-4 mt-5">
+    
+    @* Log ind sektion *@
+    <div class="card" style="min-width: 350px;">
+        <div class="card-header">
+            <h4 class="mb-0">Log ind</h4>
+        </div>
+        <div class="card-body">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger">
+                    @Html.ValidationSummary()
+                </div>
+            }
+            <form method="post" asp-action="Login" asp-controller="Account">
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" name="email" required />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Adgangskode</label>
+                    <input type="password" class="form-control" name="password" required />
+                </div>
+                <button type="submit" class="btn btn-success w-100">Log ind</button>
+            </form>
+        </div>
+    </div>
+
+    @* Registrer sektion *@
+    <div class="card" style="min-width: 350px;">
+        <div class="card-header">
+            <h4 class="mb-0">Opret bruger</h4>
+        </div>
+        <div class="card-body">
+            <form method="post" asp-action="Register" asp-controller="Account">
+                <div class="mb-3">
+                    <label class="form-label">Fornavn</label>
+                    <input type="text" class="form-control" name="fName" required />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Efternavn</label>
+                    <input type="text" class="form-control" name="lName" required />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" name="email" required />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Telefon</label>
+                    <input type="text" class="form-control" name="phone" required />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Adgangskode</label>
+                    <input type="password" class="form-control" name="password" required />
+                </div>
+                <button type="submit" class="btn btn-success w-100">Opret bruger</button>
+            </form>
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,16 @@
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\bin\Debug\net10.0\Mealfolio.DataAccess.deps.json
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\bin\Debug\net10.0\Mealfolio.DataAccess.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\bin\Debug\net10.0\Mealfolio.DataAccess.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\bin\Debug\net10.0\Mealfolio.Models.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\bin\Debug\net10.0\Mealfolio.Models.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.csproj.AssemblyReference.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.AssemblyInfoInputs.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.AssemblyInfo.cs
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.csproj.CoreCompileInputs.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.sourcelink.json
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfoli.328F5AC0.Up2Date
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\refint\Mealfolio.DataAccess.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\Mealfolio.DataAccess.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\Mealfolio.DataAccess\obj\Debug\net10.0\ref\Mealfolio.DataAccess.dll

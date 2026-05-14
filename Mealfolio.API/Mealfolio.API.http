@@ -1,0 +1,6 @@
+@Mealfolio.API_HostAddress = http://localhost:5222
+
+GET {{Mealfolio.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

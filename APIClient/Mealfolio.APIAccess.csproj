@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DTO\Mealfolio.DTOs.csproj" />
+    <ProjectReference Include="..\Mealfolio.API\Mealfolio.API.csproj" />
+    <ProjectReference Include="..\Models\Mealfolio.Models.csproj" />
+  </ItemGroup>
+
+</Project>

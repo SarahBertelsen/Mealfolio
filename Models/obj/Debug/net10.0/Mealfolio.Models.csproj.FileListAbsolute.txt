@@ -1,0 +1,12 @@
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\bin\Debug\net10.0\Mealfolio.Models.deps.json
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\bin\Debug\net10.0\Mealfolio.Models.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\bin\Debug\net10.0\Mealfolio.Models.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\Mealfolio.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\Mealfolio.Models.AssemblyInfoInputs.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\Mealfolio.Models.AssemblyInfo.cs
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\Mealfolio.Models.csproj.CoreCompileInputs.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\Mealfolio.Models.sourcelink.json
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\Mealfolio.Models.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\refint\Mealfolio.Models.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\Mealfolio.Models.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\Models\obj\Debug\net10.0\ref\Mealfolio.Models.dll

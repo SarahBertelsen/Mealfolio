@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Bruger forside";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Velkommen</h1>
+</div>
+
+@*Find bruger*@
+<h2>Find en bruger ud fra bruger id</h2>
+<input type="number" id="søgId" placeholder="Indtast bruger id"/>
+<button onclick="getUser()">Find bruger</button>
+
+<div id="søgResultat" style="display:none">
+    <input type="text" id="søgFornavn" placeholder="Fornavn" readonly />
+    <input type="text" id="søgEfternavn" placeholder="Efternavn" readonly />
+    <input type="email" id="søgMail" placeholder="Email" readonly />
+    <input type="text" id="søgTelefon" placeholder="Telefon" readonly />
+    <input type="text" id="søgRolle" placeholder="Rolle" readonly />
+</div>
+
+@*Opret ny bruger*@
+<h2>Opret en ny bruger</h2>
+<input type="text" id="opretFornavn" placeholder="Fornavn"/>
+<input type="text" id="opretEfternavn" placeholder="Efternavn" />
+<input type="email" id="opretMail" placeholder="Mail" />
+<input type="text" id="opretTelefon" placeholder="Telefon" />
+<input type="text" id="opretRolle" placeholder="Rolle" />
+<button onclick="createUser()">Opret bruger</button>
+
+@*Opdatér bruger*@
+<h2>Opdater din bruger</h2>
+@*Søg efter brugeren*@
+<input type="number" id="opdaterId" placeholder="Indtast bruger id"/>
+ <button onclick ="findUserForUpdate()">Find bruger</button>
+
+@*Opdatér brugeren info - uden mulighed for at ændre id*@
+<div id="opdaterFormular" style="display:none">
+<input type="text" id="opdaterFornavn" placeholder="Fornavn" />
+<input type="text" id="opdaterEfternavn" placeholder="Efternavn" />
+<input type="email" id="opdaterMail" placeholder="Mail" />
+<input type="text" id="opdaterTelefon" placeholder="Telefon" />
+<input type="text" id="opdaterRolle" placeholder="Rolle" />
+<button onclick="updateUser()">Opdater bruger</button>
+</div>
+
+@*Slet bruger*@
+<h2>Slet din bruger</h2>
+<input type="number" id="sletId" placeholder="Indtast bruger id"/>
+<button onclick="findUserForDeletion()">Søg efter bruger</button>
+
+<div id="sletFormular" style="display:none">
+    <input type="text" id="sletFornavn" placeholder="Fornavn" readonly/>
+    <input type="text" id="sletEfternavn" placeholder="Efternavn" readonly />
+    <input type="text" id="sletMail" placeholder="Mail" readonly />
+    <p>Er du sikker på at du vil slette denne bruger?</p>
+    <button onclick="deleteUser()">Slet bruger</button>
+</div>
+
+<script src="~/js/user.js"></script>

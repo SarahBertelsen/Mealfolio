@@ -1,0 +1,16 @@
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\bin\Debug\net10.0\Mealfolio.DTOs.deps.json
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\bin\Debug\net10.0\Mealfolio.DTOs.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\bin\Debug\net10.0\Mealfolio.DTOs.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\bin\Debug\net10.0\Mealfolio.Models.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\bin\Debug\net10.0\Mealfolio.Models.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.csproj.AssemblyReference.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.AssemblyInfoInputs.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.AssemblyInfo.cs
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.csproj.CoreCompileInputs.cache
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.sourcelink.json
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfoli.CE890080.Up2Date
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\refint\Mealfolio.DTOs.dll
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\Mealfolio.DTOs.pdb
+C:\GitHub\3.SemesterProjekt\Mealfolio\DTO\obj\Debug\net10.0\ref\Mealfolio.DTOs.dll

@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="APIClient/Mealfolio.APIAccess.csproj" />
+  <Project Path="DTO/Mealfolio.DTOs.csproj" Id="0b58c9d2-2928-4755-9140-479cd94d232c" />
+  <Project Path="Mealfolio.Admin/Mealfolio.Admin.csproj" />
+  <Project Path="Mealfolio.API/Mealfolio.API.csproj" />
+  <Project Path="Mealfolio.DataAccess/Mealfolio.DataAccess.csproj" />
+  <Project Path="Mealfolio.Tests/Mealfolio.Tests.csproj" />
+  <Project Path="Mealfolio.WebClient/Mealfolio.WebClient.csproj" />
+  <Project Path="Models/Mealfolio.Models.csproj" />
+</Solution>

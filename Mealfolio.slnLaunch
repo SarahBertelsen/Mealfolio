@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Mealfolio.API\\Mealfolio.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Mealfolio.WebClient\\Mealfolio.WebClient.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Mealfolio.Admin\\Mealfolio.Admin.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
