@@ -13,3 +13,6 @@ with expirationdates. The idea is, that the ingredients automatically transfer f
 item is bought, and an average duration allows the system to notify the user, when an item is about to go bad and
 needs to be used. In this way, our system can contribute to a more sustainable and cheaper way of life, where
 less food will be wasted.
+
+It is important to notify the reader, that this project was a shared commitment between myself and
+two others, however, I have chosen to upload this on my private GitHub for my personal portfolio.
